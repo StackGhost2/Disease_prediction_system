@@ -106,10 +106,15 @@ Or extract the ZIP file and open the project folder.
 ## 2. Create a Virtual Environment
 
 ### Windows
-
-```bash
+#### cmd
+```cmd
 python -m venv .venv
 .venv\Scripts\activate
+```
+#### bash
+```bash
+python -m venv .venv
+.venv/Scripts/activate
 ```
 
 ### Linux / macOS
